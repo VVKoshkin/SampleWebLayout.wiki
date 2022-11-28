@@ -35,4 +35,5 @@
 * footer-socnets - для ссылок на соцсети в футере
 * footer-socnet__link + footer-socnet__img - ссылка и картинка ссылки
 4. Что по JS?
+
 Подключен jQuery через CDN. Подключен main.js, в нём только логика работы хамбургера.
